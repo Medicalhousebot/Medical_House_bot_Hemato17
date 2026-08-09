@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>کورس خون | اختلالات پلاسماسل و مالتیپل میلوما</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap');
+
+    :root {
+      --primary:    #1a237e;
+      --secondary:  #283593;
+      --accent1:    #0277bd;
+      --accent2:    #00838f;
+      --accent3:    #6a1b9a;
+      --accent4:    #ad1457;
+      --accent5:    #e65100;
+      --bg:         #f0f4ff;
+      --card:       #ffffff;
+      --text:       #1a1a2e;
+      --muted:      #546e7a;
+      --border:     #c5cae9;
+      --green:      #1b5e20;
+      --greenlight: #e8f5e9;
+      --redlight:   #ffebee;
+      --red:        #b71c1c;
+      --yellowlight:#fff8e1;
+      --yellow:     #f57f17;
+      --bluelight:  #e3f2fd;
+      --blue:       #0d47a1;
+      --purplelight:#f3e5f5;
+      --purple:     #4a148c;
+      --teallight:  #e0f7fa;
+      --teal:       #006064;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #0277bd 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 30px 50px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover h1 {
+      font-size: 2.2em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .cover h2 {
+      font-size: 1.3em;
+      font-weight: 400;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cover .meta-item {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+    .cover .meta-item span { display: block; font-weight: 700; font-size: 14px; margin-top: 3px; }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      margin: 30px auto;
+      max-width: 960px;
+      border-radius: 16px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 20px rgba(26,35,126,0.08);
+      border-right: 5px solid var(--primary);
+    }
+    .toc h3 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toc ol {
+      padding-right: 20px;
+    }
+    .toc ol li {
+      padding: 6px 0;
+      color: var(--accent1);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .toc ol li a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .toc ol li a:hover { color: var(--primary); text-decoration: underline; }
+
+    /* ===== MAIN WRAPPER ===== */
+    .main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 100px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-header {
+      border-radius: 14px;
+      padding: 18px 25px;
+      margin: 40px 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.25em;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .section-header .icon {
+      font-size: 1.4em;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .sh-blue   { background: linear-gradient(135deg, #1565c0, #0288d1); }
+    .sh-purple { background: linear-gradient(135deg, #6a1b9a, #ab47bc); }
+    .sh-teal   { background: linear-gradient(135deg, #00695c, #26a69a); }
+    .sh-red    { background: linear-gradient(135deg, #b71c1c, #ef5350); }
+    .sh-orange { background: linear-gradient(135deg, #e65100, #ff7043); }
+    .sh-green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
+    .sh-indigo { background: linear-gradient(135deg, #283593, #5c6bc0); }
+    .sh-pink   { background: linear-gradient(135deg, #880e4f, #e91e63); }
+    .sh-brown  { background: linear-gradient(135deg, #4e342e, #8d6e63); }
+
+    /* ===== SUBSECTION ===== */
+    .subsection {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid transparent;
+    }
+    .sub-blue   { border-top-color: #1565c0; }
+    .sub-purple { border-top-color: #6a1b9a; }
+    .sub-teal   { border-top-color: #00695c; }
+    .sub-red    { border-top-color: #b71c1c; }
+    .sub-orange { border-top-color: #e65100; }
+    .sub-green  { border-top-color: #1b5e20; }
+    .sub-indigo { border-top-color: #283593; }
+    .sub-pink   { border-top-color: #880e4f; }
+    .sub-brown  { border-top-color: #4e342e; }
+
+    .subsection h4 {
+      font-size: 1.05em;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+      color: var(--secondary);
+    }
+
+    /* ===== INFO BOX ===== */
+    .infobox {
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .infobox .ib-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+    .ib-blue   { background: var(--bluelight);   border-right: 4px solid #1565c0; color: #0d1b5e; }
+    .ib-green  { background: var(--greenlight);  border-right: 4px solid #2e7d32; color: #1b3a1f; }
+    .ib-red    { background: var(--redlight);    border-right: 4px solid #c62828; color: #5c0000; }
+    .ib-yellow { background: var(--yellowlight); border-right: 4px solid #f9a825; color: #4a2c00; }
+    .ib-purple { background: var(--purplelight); border-right: 4px solid #6a1b9a; color: #2d0048; }
+    .ib-teal   { background: var(--teallight);   border-right: 4px solid #006064; color: #003033; }
+
+    /* ===== LIST STYLES (iOS/Safari Safe Fix) ===== */
+    .list-styled {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .list-styled li {
+      padding: 6px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      border-bottom: 1px dotted #e8eaf6;
+    }
+    .list-styled li:last-child { border-bottom: none; }
+    .list-styled li::before {
+      content: '◈';
+      color: var(--accent1);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .list-styled.green li::before  { color: #2e7d32; }
+    .list-styled.red li::before    { color: #c62828; }
+    .list-styled.purple li::before { color: #6a1b9a; }
+    .list-styled.teal li::before   { color: #006064; }
+    .list-styled.orange li::before { color: #e65100; }
+
+    .li-content {
+      flex: 1;
+      display: inline;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    /* ===== KEY-VALUE ROW (iOS/Safari Safe Fix) ===== */
+    .kv-row {
+      padding: 8px 0;
+      font-size: 14px;
+      border-bottom: 1px dotted #e0e4f8;
+      line-height: 1.8;
+    }
+    .kv-row:last-child { border-bottom: none; }
+    .kv-key {
+      font-weight: 700;
+      color: var(--secondary);
+      display: inline;
+      margin-left: 6px;
+    }
+    .kv-value {
+      color: var(--text);
+      display: inline;
+    }
+
+    /* ===== TAGS / PILLS ===== */
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 2px 2px;
+    }
+    .tag-blue   { background: #e3f2fd; color: #0d47a1; }
+    .tag-red    { background: #ffebee; color: #b71c1c; }
+    .tag-green  { background: #e8f5e9; color: #1b5e20; }
+    .tag-purple { background: #f3e5f5; color: #4a148c; }
+    .tag-orange { background: #fff3e0; color: #e65100; }
+    .tag-teal   { background: #e0f7fa; color: #006064; }
+    .tag-yellow { background: #fff8e1; color: #f57f17; }
+    .tag-pink   { background: #fce4ec; color: #880e4f; }
+
+    /* ===== TABLE ===== */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border-radius: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table thead tr {
+      background: var(--primary);
+      color: white;
+    }
+    table thead th {
+      padding: 12px 14px;
+      text-align: right;
+      font-weight: 700;
+    }
+    table tbody tr:nth-child(even) { background: #f5f7ff; }
+    table tbody tr:hover { background: #e8eaf6; }
+    table tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e0e4f8;
+      vertical-align: top;
+      line-height: 1.7;
+    }
+    table tbody tr:last-child td { border-bottom: none; }
+
+    /* ===== GRID 2-COL ===== */
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 14px 0;
+    }
+    @media(max-width:640px){ .grid2 { grid-template-columns: 1fr; } }
+
+    /* ===== MINI CARD ===== */
+    .mini-card {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      line-height: 1.8;
+    }
+    .mc-blue   { background: #e8eaf6; border-right: 3px solid #3949ab; }
+    .mc-green  { background: #e8f5e9; border-right: 3px solid #388e3c; }
+    .mc-red    { background: #ffebee; border-right: 3px solid #e53935; }
+    .mc-purple { background: #f3e5f5; border-right: 3px solid #8e24aa; }
+    .mc-orange { background: #fff3e0; border-right: 3px solid #f4511e; }
+    .mc-teal   { background: #e0f7fa; border-right: 3px solid #00838f; }
+    .mini-card h5 { font-weight: 700; margin-bottom: 8px; font-size: 14px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    strong.em { color: #b71c1c; }
+    strong.em2 { color: #1565c0; }
+    strong.em3 { color: #2e7d32; }
+    strong.em4 { color: #6a1b9a; }
+
+    /* ===== سیستم تعاملی یادداشت‌های درون‌متنی مینیاتوری ===== */
+    .note-marker {
+      background-color: #ffd54f !important;
+      border: 1px solid #ffb300 !important;
+      color: #000 !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      padding: 1px 4px !important;
+      margin: 0 3px !important;
+      font-size: 11px !important;
+      user-select: none !important;
+      display: inline-block !important;
+      vertical-align: middle !important;
+      font-weight: bold !important;
+      position: relative;
+      animation: notePulse 2s infinite;
+    }
+    @keyframes notePulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    .note-tooltip {
+      display: none;
+      position: absolute;
+      bottom: 125%;
+      right: 0;
+      background: #37474f;
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      min-width: 180px;
+      max-width: 250px;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      white-space: normal;
+      line-height: 1.5;
+      font-weight: normal;
+      text-align: right;
+    }
+    .note-marker:hover .note-tooltip, .note-marker:active .note-tooltip {
+      display: block !important;
+    }
+
+    /* ===== پنجره مودال مدیریت یادداشت‌ها ===== */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26, 35, 126, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      direction: rtl;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      border-top: 5px solid var(--primary);
+    }
+    .modal-card h4 {
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .modal-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      resize: none;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 13px;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-danger { background: var(--red); color: white; }
+    .btn-secondary { background: #eceff1; color: #37474f; }
+
+    /* ===== نوار ابزار تعاملی انتهای صفحه ===== */
+    #highlight-panel {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+      border-radius: 50px;
+      padding: 10px 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--primary);
+      direction: rtl;
+      width: max-content;
+      max-width: 95%;
+    }
+    #highlight-panel span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hl-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .hl-btn:hover { transform: scale(1.15); }
+    .hl-btn-yellow { background-color: #fff59d; }
+    .hl-btn-green  { background-color: #c8e6c9; }
+    .hl-btn-blue   { background-color: #bbdefb; }
+    .hl-btn-pink   { background-color: #f8bbd0; }
+    .panel-action-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .panel-action-btn-red { background: var(--red); }
+  </style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="badge">کورس بیماری‌های خون (هماتولوژی) </div>
+  <h1>مقدمات بیماری‌های خون: اختلالات پلاسماسل و مالتیپل میلوما</h1>
+  <div class="meta">
+    <div class="meta-item">مدرس: <span>دکتر مرتضوی زاده</span></div>
+    <div class="meta-item">نویسنده: <span>احمدرضا عبداللهی پور</span></div>
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+  </div>
+</div>
+
+<!-- ===== TOC ===== -->
+<div class="toc">
+  <h3>📋 فهرست مطالب این جلسه</h3>
+  <ol>
+    <li><a href="#sec1">مفهوم کلی اختلالات پلاسماسل (Plasma Cell Disorders) و ویژگی‌های مورفولوژیک</a></li>
+    <li><a href="#sec2">بیماری مالتیپل میلوما (Multiple Myeloma): ساختار، ایمونوگلوبولین‌ها و اتیولوژی</a></li>
+    <li><a href="#sec3">تظاهرات بالینی، نشانه‌ها و نماد تشخیصی CRAB-M</a></li>
+    <li><a href="#sec4">پاتوفیزیولوژی عوارض ارگان‌ها: کلیه، استخوان، آنمی و هایپرویسکوزیته</a></li>
+    <li><a href="#sec5">یافته‌های تشخیصی، آزمایشگاهی و تصویربرداری</a></li>
+    <li><a href="#sec6">افتراق مالتیپل میلوما از MGUS (گاموپاتی مونوکلونال با اهمیت نامشخص)</a></li>
+    <li><a href="#sec7">پیش‌آگهی، طول عمر و مرحله‌بندی (Staging) بیماری</a></li>
+    <li><a href="#sec8">پروتکل‌های درمانی کامل: از شیمی‌درمانی تا داروهای هدفمند و پیوند</a></li>
+    <li><a href="#sec9">بیماری ماکروگلوبولینمی والدنشتروم (Waldenström Macroglobulinemia)</a></li>
+  </ol>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="main">
+
+  <!-- SECTION 1 -->
+  <div id="sec1" class="section-header sh-blue">
+    <div class="icon">🔬</div>
+    <div>۱. اختلالات پلاسماسل (Plasma Cell Disorders / Dyscrasias)</div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h4>تعریف و ماهیت آسیب‌شناسی</h4>
+    <p>
+      مغز استخوان محل تکامل سلول‌های لنفوئیدی است. سلول‌های <strong class="em2">Mature (بالغ)</strong> رده لنفوئیدی پس از تمایز نهایی به <strong class="em">پلاسماسل (Plasma Cell)</strong> تبدیل می‌شوند. 
+      به بدخیمی‌ها و تکثیر غیرطبیعی سلول‌های پلاسماسل، اصطلاحاً <strong class="em">Plasma cell disorder</strong> یا <strong class="em">Plasma cell dyscrasia</strong> گفته می‌شود که شامل طیف وسیعی از اختلالات خونی است. شایع‌ترین و مهم‌ترین بیماری بدخیم در این زمینه، <strong class="em">مالتیپل میلوما (Multiple Myeloma)</strong> نامیده می‌شود.
+    </p>
+
+    <div class="infobox ib-blue">
+      <span class="ib-icon">ℹ️</span>
+      <div>
+        <strong>نکته مهم هماتولوژی:</strong> تقریباً تمامی بیماری‌های هماتولوژی به صورت بدخیم (<span class="tag tag-red">Malignant</span>) ظاهر می‌شوند؛ به جز اکثر آنمی‌ها که بیماری بدخیم محسوب نمی‌شوند.
+      </div>
+    </div>
+
+    <h4 style="margin-top:20px;">ویژگی‌های مورفولوژیک پلاسماسل‌های نرمال و بدخیم</h4>
+    <p>
+      در لام بررسی مغز استخوان، شناسایی دقیق پلاسماسل‌ها اهمیت تشخیصی بالایی دارد. گاهی اوقات این سلول‌ها با سلول‌های ارتروئید (Erythroid) اشتباه گرفته می‌شوند، اما ویژگی‌های اختصاصی زیر جهت تشخیص افتراقی آن‌ها وجود دارد:
+    </p>
+
+    <ul class="list-styled green">
+      <li>
+        <span class="li-content">
+          <strong>هسته کناری (Eccentric Nucleus):</strong> هسته پلاسماسل کاملاً در یک طرف سلول (یک‌طرفه/کناری) قرار گرفته است.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>سیتوپلاسم وسیع و بازوفیلیک:</strong> دارای سیتوپلاسمی نسبتاً وسیع‌تر با رنگ‌آمیزی شدیداً بازوفیلیک (آبی‌رنگ) است.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>هاله‌ی روشن اطراف هسته (Perinuclear Halo):</strong> در اطراف هسته یک ناحیه شفاف و کم‌رنگ دیده می‌شود که نشان‌دهنده دستگاه گلژی بسیار فعال سلول (جهت ترشح پروتئین) است.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>کروماتین فشرده و درهم پیچیده:</strong> الگوی کروماتین هسته ظاهری شبیه به چرخ کالاسکه یا صفحه ساعت دارد.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong class="em">پلاسماسل‌های بدخیم:</strong> در مالتیپل میلوما، سلول‌ها دارای خصوصیات مورفولوژیک مشخصی مانند سلول‌های دوهسته‌ای یا چندهسته‌ای، هسته‌ک‌های متعدد و اجسام گلژی غیرطبیعی هستند.
+        </span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 2 -->
+  <div id="sec2" class="section-header sh-purple">
+    <div class="icon">🩸</div>
+    <div>۲. بیماری مالتیپل میلوما (Multiple Myeloma): ساختار ایمونوگلوبولین‌ها و اتیولوژی</div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>وظایف پلاسماسل‌ها و ساختار آنتی‌بادی</h4>
+    <p>
+      وظیفه اصلی پلاسماسل‌ها، تولید آنتی‌بادی (ایمونوگلوبولین) در سیستم ایمنی هومورال (<span class="tag tag-purple">Humoral Immunity</span>) است. ایمونوگلوبولین‌های اصلی بدن شامل <span class="tag tag-blue">IgG</span>، <span class="tag tag-green">IgM</span>، <span class="tag tag-orange">IgA</span>، <span class="tag tag-purple">IgE</span> و <span class="tag tag-pink">IgD</span> هستند که هرکدام وظیفه ایمنی مشخصی دارند.
+    </p>
+    
+    <div class="grid2">
+      <div class="mini-card mc-purple">
+        <h5>زنجیره سنگین (Heavy Chain)</h5>
+        <p>شامل ۵ کلاس اصلی است: IgG, IgM, IgA, IgE, IgD. هر آنتی‌بادی کامل دارای دو زنجیره سنگین همسان است.</p>
+      </div>
+      <div class="mini-card mc-blue">
+        <h5>زنجیره سبک (Light Chain)</h5>
+        <p>شامل ۲ تیپ اصلی است: <strong class="em2">کاپا (Kappa)</strong> و <strong class="em2">لاندا (Lambda)</strong>. هر آنتی‌بادی کامل دارای دو زنجیره سبک همسان است.</p>
+      </div>
+    </div>
+
+    <div class="infobox ib-purple">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>اختلال در مالتیپل میلوما:</strong> در بیماری مالتیپل میلوما، زنجیره کامل و سالم ایمونوگلوبولین تولید نمی‌شود؛ بلکه ایمونوگلوبولین ناقص ترشح می‌گردد که ممکن است فقط شامل <span class="tag tag-red">Heavy Chain</span> یا فقط <span class="tag tag-red">Light Chain</span> باشد. این ایمونوگلوبولین ترشح‌شده <strong class="em">فاقد عملکرد ایمنی (Non-functional)</strong> است و نه تنها ایمنی ایجاد نمی‌کند، بلکه تنها باعث تجمع شدید پروتئین و آسیب زودهنگام به بافت‌های بدن (به‌خصوص بافت کلیه) می‌شود.
+      </div>
+    </div>
+
+    <h4 style="margin-top:20px;">اتیولوژی و عوامل خطر بیماری</h4>
+    <p>
+      علت دقیق ایجاد مالتیپل میلوما ناشناخته است، اما پرولیفراسیون بی‌رویه و بدخیم پلاسماسل‌ها می‌تواند به صورت مونوکلونال تحت تاثیر عوامل زیر تحریک شود:
+    </p>
+    <div class="kv-row">
+      <div class="kv-key">۱. پرتوگیری (Radiation):</div>
+      <div class="kv-value">تماس با اشعه‌های یونیزان یکی از عوامل اثبات‌شده در جهش ژنتیکی پلاسماسل‌ها است.</div>
+    </div>
+    <div class="kv-row">
+      <div class="kv-key">۲. مشاغل خاص:</div>
+      <div class="kv-value">افراد شاغل در صنایع نفتی، شیمیایی و نجارها (کسانی که با چوب و مواد شیمیایی کار می‌کنند) شانس بروز میلومای بالاتری دارند.</div>
+    </div>
+    <div class="kv-row">
+      <div class="kv-key">۳. تحریک مزمن آنتی‌ژنی:</div>
+      <div class="kv-value">تماس آنتی‌ژنی مکرر و تحریک مداوم ژن‌ها در طول زندگی می‌تواند منجر به پرولیفراسیون بی‌رویه و بدخیم شدن پلاسماسل‌ها گردد.</div>
+    </div>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">👑</span>
+      <div>
+        در میان تومورهای اولیه استخوان (<span class="tag tag-yellow">Primary Bone Tumors</span>)، میلوما <strong class="em">شایع‌ترین تومور اولیه استخوان</strong> است.
+      </div>
+    </div>
+
+    <h4 style="margin-top:20px;">اپیدمیولوژی و سن بروز</h4>
+    <ul class="list-styled purple">
+      <li>
+        <span class="li-content">
+          <strong>سن بروز جهانی:</strong> مالتیپل میلوما معمولاً در سنین بالا (بالای ۶۰ تا ۶۵ سال) دیده می‌شود و بروز آن در سنین پایین نادر است. بیشترین میزان بروز بین <strong>۶۰ تا ۷۰ سالگی</strong> است.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>وضعیت در ایران:</strong> بر خلاف آمار جهانی، در کشور ایران بروز مالتیپل میلوما در <strong>سنین پایین‌تر</strong> نیز بسیار شایع و گزارش‌شده است.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>جنسیت:</strong> میزان بروز بیماری در آقایان اندکی بیشتر از خانم‌ها می‌باشد.
+        </span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 3 -->
+  <div id="sec3" class="section-header sh-red">
+    <div class="icon">🚨</div>
+    <div>۳. علائم بالینی و رمز تشخیصی CRAB-M</div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h4>رمز تشخیصی CRAB-M</h4>
+    <p>
+      پرولیفراسیون مونوکلونال پلاسماسل‌ها سبب بروز علائم چندارگانی می‌شود. جهت حفظ و مرور سریع علائم بالینی اصلی مالتیپل میلوما، از رمز <strong class="em" style="font-size:1.2em;">CRAB-M</strong> استفاده می‌شود:
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>حرف</th>
+            <th>علامت بالینی (English)</th>
+            <th>مفهوم و تظاهر بالینی</th>
+            <th>مکانیسم اولیه</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong class="em">C</strong></td>
+            <td><span class="tag tag-red">Calcium</span></td>
+            <td>هایپرکلسیمی (افزایش کلسیم خون)</td>
+            <td>تخریب شدید استخوان توسط استئوکلاست‌ها</td>
+          </tr>
+          <tr>
+            <td><strong class="em">R</strong></td>
+            <td><span class="tag tag-orange">Renal Failure</span></td>
+            <td>نارسایی کلیوی و افزایش اوره/کراتینین</td>
+            <td>رسوب زنجیره‌های سبک، کلسیم و عفونت‌ها</td>
+          </tr>
+          <tr>
+            <td><strong class="em">A</strong></td>
+            <td><span class="tag tag-yellow">Anemia</span></td>
+            <td>آنمی (کم‌خونی نورموکروم نورموسیتیک)</td>
+            <td>اشغال مغز استخوان توسط سلول‌های میلومایی</td>
+          </tr>
+          <tr>
+            <td><strong class="em">B</strong></td>
+            <td><span class="tag tag-purple">Bone Pain</span></td>
+            <td>درد شدید استخوانی و شکستگی پاتولوژیک</td>
+            <td>ضایعات لیتی استخوان (Punched-out)</td>
+          </tr>
+          <tr>
+            <td><strong class="em">M</strong></td>
+            <td><span class="tag tag-blue">Monoclonal / Misc</span></td>
+            <td>افزایش ویسکوزیته خون، M-Protein و عفونت</td>
+            <td>تولید بیش از حد ایمونوگلوبولین مونوکلونال</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">📌</span>
+      <div>
+        <strong>ویژگی درد استخوانی میلوما:</strong> بیش از <strong class="em">۷۰٪ بیماران</strong> با درد استخوان مراجعه می‌کنند. درد استخوانی بیماران میلوما به گونه‌ای است که <strong class="em">در شب و هنگام خواب شدیدتر و بدتر می‌شود</strong>. این دردها بیش از همه در <strong>ستون فقرات</strong> احساس می‌شوند.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 4 -->
+  <div id="sec4" class="section-header sh-orange">
+    <div class="icon">⚙️</div>
+    <div>۴. پاتوفیزیولوژی اختلالات ارگان‌ها در میلوما</div>
+  </div>
+
+  <div class="subsection sub-orange">
+    <h4>۱. نارسایی و آسیب‌های کلیوی (Renal Complications)</h4>
+    <p>درگیری کلیه در ۶۰ تا ۷۰ درصد بیماران میلوما دیده می‌شود و نارسایی آشکار کلیه (Overt Renal Failure) در حدود ۲۵٪ بیماران رخ می‌دهد. علل آسیب کلیه به ترتیب اهمیت عبارتند از:</p>
+    
+    <ul class="list-styled orange">
+      <li>
+        <span class="li-content">
+          <strong>۱. رسوب کلسیم درون کلیه (Hypercalcemia):</strong> <strong class="em">شایع‌ترین علت</strong> آسیب کلیوی در میلوما است.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>۲. رسوب زنجیره سبک ایمونوگلوبولین (Light Chain Deposition):</strong> آسیب توبولار پروگزیمال و ایجاد <span class="tag tag-red">Myeloma Kidney</span> به دلیل انفیfiltration پلاسماسل‌ها یا رسوب پروتئین بنس جونز.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>۳. اسیدوز توبولار پروگزیمال کلیوی (Proximal RTA):</strong> ضایعه توبولی کلیه بسیار شایع بوده و آسیب به توبول‌های پروگزیمال رخ می‌دهد.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>۴. عفونت‌های مکرر کلیوی (Renal Infections):</strong> مستعد بودن بیمار به عفونت باعث پیئلونفریت و نارسایی کلیه می‌شود.
+        </span>
+      </li>
+    </ul>
+
+    <h4 style="margin-top:20px;">۲. پوکی استخوان و ضایعات تخریبی (Bone Turnover & Osteolysis)</h4>
+    <p>
+      پلاسماسل‌های بدخیم ماده‌ای به نام <strong class="em">فاکتور فعال‌کننده استئوکلاست (Osteoclast Activating Factor یا OAF)</strong> ترشح می‌کنند.
+    </p>
+    
+    <div class="grid2">
+      <div class="mini-card mc-green">
+        <h5>حالت نرمال بدن</h5>
+        <p>هنگامی که یک استئوکلاست اکتیو می‌شود، به دنبال آن استئوبلاست نیز فعال می‌گردد و فرآیند بازسازی و چرخه استخوان (<span class="tag tag-green">Turnover</span>) متوازن است.</p>
+      </div>
+      <div class="mini-card mc-red">
+        <h5>حالت مالتیپل میلوما</h5>
+        <p>فعالیت استئوکلاستیک شدیدی وجود دارد، اما <strong class="em">فعالیت استئوبلاستیک کاملاً متوقف شده است!</strong> در نتیجه استخوان مرتباً تخریب شده، خوردگی ایجاد شده و کلسیم وارد خون می‌شود.</p>
+      </div>
+    </div>
+
+    <ul class="list-styled red">
+      <li>
+        <span class="li-content">
+          تخریب استخوان منجر به <strong class="em">هایپرکلسیمی (Hypercalcemia)</strong> شده که خود باعث خواب‌آلودگی، علائم نورولوژیک و نارسایی کلیه می‌شود.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          شکستگی‌های پاتولوژیک (<span class="tag tag-red">Pathologic Bone Fracture</span>) رخ می‌دهد.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          گاهی به دلیل ضایعات استخوانی در ستون فقرات و شکستگی مهره، فشار بر روی نخاع وارد شده و منجر به <strong class="em">فلج اندام‌ها</strong> و وضعیت اورژانس جراحی می‌شود.
+        </span>
+      </li>
+    </ul>
+
+    <h4 style="margin-top:20px;">۳. پاتوفیزیولوژی بر اساس تیپ زنجیره تولیدی</h4>
+    <p>پاتوجنز میلوما و علائم بروز یافته بستگی مستقیم به نوع آنتی‌بادی مونوکلونال تولیدشده دارد:</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>نوع زنجیره ترشحی</th>
+            <th>میزان شیوع در میلوما</th>
+            <th>تظاهر بالینی و عارضه اصلی غالب</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong class="em2">IgG</strong></td>
+            <td><span class="tag tag-blue">بالای ۷۰٪ (شایع‌ترین)</span></td>
+            <td>کاهش ایمنی نرمال و مستعد شدن شدید فرد به <strong class="em">عفونت‌های مکرر</strong></td>
+          </tr>
+          <tr>
+            <td><strong class="em4">IgA</strong></td>
+            <td>رتبه دوم شیوع</td>
+            <td>بروز شیوع بالای <strong class="em">علائم استخوانی و Bone Pain شدید</strong></td>
+          </tr>
+          <tr>
+            <td><strong class="em">Chain Light & IgD</strong></td>
+            <td>شیوع متوسط</td>
+            <td>ایجاد عوارض و آسیب‌های شدید کلیوی (<strong class="em">Renal Failure</strong>)</td>
+          </tr>
+          <tr>
+            <td><strong class="em3">IgM</strong></td>
+            <td>شیوع کمتر در میلوما</td>
+            <td>ایجاد شدید <strong class="em">سندرم هایپرویسکوزیته (HVS)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>IgE</strong></td>
+            <td>بسیار نادر</td>
+            <td>تظاهرات متغیر بالینی</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin-top:20px;">۴. اختلالات خونی، آنمی و ویسکوزیته</h4>
+    <ul class="list-styled blue">
+      <li>
+        <span class="li-content">
+          <strong>کم‌خونی (Anemia):</strong> بیش از <strong class="em">۸۰٪ بیماران میلوما</strong> دچار آنمی هستند که عمدتاً از نوع <span class="tag tag-blue">Normochromic Normocytic</span> است. علت اصلی آن انفیfiltration مغز استخوان توسط پلاسماسل‌ها (<span class="tag tag-red">Infiltration of bone marrow</span>) و پر شدن فضای سلول‌های هماتوپوئیتیک است. درجات خفیفی از همولیز و کاهش ترشح اریتروپویتین (به دلیل آسیب کلیه) نیز نقش دارند.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>ترومبوسیتوپنی و افت پلاکت:</strong> در شروع بیماری معمولاً وجود ندارد، اما در <strong class="em">مراحل پیشرفته میلوما</strong> افت پلاکت رخ می‌دهد.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>سندرم هایپرویسکوزیته (Hyperviscosity Syndrome - HVS):</strong> حضور مقادیر بالای ایمونوگلوبولین‌ها با بار مثبت و منفی باعث بالا رفتن غلظت و چسبندگی خون می‌شود. این امر منجر به چسبیدن گلبول‌های قرمز، اختلال در عروق، اختلال بینایی و علائم نورولوژیک می‌گردد.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>عفونت‌ها (Infection):</strong> به علت کاهش تولید ایمونوگلوبولین‌های نرمال، فرد مستعد بیماری می‌شود. عفونت‌های ریوی و دستگاه ادراری تناسلی (<span class="tag tag-purple">Genitourinary</span>) بدون علت مشخص شایع هستند.
+        </span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 5 -->
+  <div id="sec5" class="section-header sh-green">
+    <div class="icon">🧪</div>
+    <div>۵. یافته‌های تشخیصی، آزمایشگاهی و تصویربرداری</div>
+  </div>
+
+  <div class="subsection sub-green">
+    <h4>معیارهای پاراکلینیک و آزمایشگاهی</h4>
+    <p>در بیمار مسنی که با آنمی بدون علت، درد استخوان (به‌خصوص درد شبانه ستون فقرات)، نارسایی کلیه یا هایپرکلسیمی مراجعه می‌کند، باید بلافاصله به میلوما شک کرد.</p>
+
+    <div class="kv-row">
+      <div class="kv-key">۱. سرعت رسوب خون (ESR):</div>
+      <div class="kv-value">به دلیل هایپرویسکوزیته و پروتئین‌های فراوان، ESR به شدت افزایش می‌یابد. در فرد نرمال ESR بین ۱۰ تا ۳۰ است، اما در مالتیپل میلوما معمولاً <strong class="em" style="font-size:1.1em;">بالای ۱۰۰ mm/hr</strong> می‌رسد.</div>
+    </div>
+    
+    <div class="kv-row">
+      <div class="kv-key">۲. پدیده سکه‌ای (Rouleaux Formation):</div>
+      <div class="kv-value">در لام خون محیطی، گلبول‌های قرمز به علت اختلال در شارژ الکتریکی منفی سطحی و ویسکوزیته بالا، مثل سکه‌های روی هم چیده شده به یکدیگر می‌چسبند.</div>
+    </div>
+
+    <div class="kv-row">
+      <div class="kv-key">۳. MCV کاذب در CBC:</div>
+      <div class="kv-value">دستگاه‌های Cell Counter خودکار چند گلبول قرمز چسبیده به هم در پدیده رولو را به عنوان یک گلبول قرمز بزرگ شناسایی کرده و به اشتباه MCV را بالا (ماکروسیتوز کاذب) نشان می‌دهند.</div>
+    </div>
+
+    <div class="kv-row">
+      <div class="kv-key">۴. اندازه Beta-2 Microglobulin (β2M):</div>
+      <div class="kv-value">این پروتئین از پلاسماسل‌ها ترشح شده و <strong class="em">مهم‌ترین شاخص پیش‌آگهی (Prognosis)</strong> است. هرچه سطح β2M بیشتر باشد، پیش‌آگهی بیمار بدتر است.</div>
+    </div>
+
+    <div class="kv-row">
+      <div class="kv-key">۵. وضعیت آلکالن فسفاتاز (ALP):</div>
+      <div class="kv-value"><strong class="em3">سطح آلکالن فسفاتاز سرم (ALP) در میلوما نرمال است!</strong> زیرا ALP با فعالیت استئوبلاستیک مرتبط است و در میلوما استئوبلاست‌ها مهار شده‌اند. (مگر اینکه میکروفراکتورهای متعدد رخ دهد که به طور موقت استئوبلاست‌ها را فعال کند).</div>
+    </div>
+
+    <div class="kv-row">
+      <div class="kv-key">۶. الکتروفورز پروتئین (SPEP & UPEP):</div>
+      <div class="kv-value">در الکتروفورز پروتئین‌های سرم یا ادرار، یک موج تیز و باریک در ناحیه گاما دیده می‌شود که به آن <span class="tag tag-purple">Monoclonal M-Spike</span> می‌گویند. پروتئین تام بالا و آلبومین پایین است.</div>
+    </div>
+
+    <h4 style="margin-top:20px;">آزمایش مغز استخوان (Bone Marrow Exam)</h4>
+    <p>
+      آزمایش مغز استخوان برای تشخیص قطعیت مالتیپل میلوما <strong class="em">الزامی و اجباری</strong> است.
+    </p>
+    <ul class="list-styled green">
+      <li>
+        <span class="li-content">
+          در فرد نرمال، پلاسماسل‌های مغز استخوان زیر ۳ تا ۵ درصد هستند.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          برای تشخیصی بودن میلوما، معمولاً باید <strong class="em">بیش از ۱۰٪ سلول‌های مغز استخوان (BM)</strong> پلاسماسل باشند (همراه با معیار CRAB).
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong class="em" style="font-size:1.05em;">نکته طلایی:</strong> اگر درصد پلاسماسل‌های مغز استخوان <strong class="em">بالای ۳۰٪</strong> باشد، به تنهایی و بدون نیاز به سایر معیارهای تشخیصی، تشخیصی قطعی برای مالتیپل میلوما محسوب می‌شود.
+        </span>
+      </li>
+    </ul>
+
+    <h4 style="margin-top:20px;">یافته‌های تصویربرداری استخوان</h4>
+    <div class="infobox ib-teal">
+      <span class="ib-icon">💀</span>
+      <div>
+        <strong>ضایعات Punched-out Lesion:</strong> در گرافی‌های ساده (X-Ray) استخوان‌های پهن مانند <strong class="em">جمجمه (Skull)</strong>، خوردگی‌های استخوانی به صورت دایره‌های شفاف و سوراخ‌سوراخ دیده می‌شود که اصطلاحاً به آن‌ها ضایعات <span class="tag tag-teal">Punched-out lesion</span> می‌گویند.
+      </div>
+    </div>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>چرا اسکن استخوان (Bone Scan) با تکنسیم در میلوما بی‌فایده است؟</strong><br/>
+        اسکن استخوان رادیوایزوتوپ (با تکنسیم) میزان فعالیت <strong class="em">استئوبلاستیک</strong> را نشان می‌دهد. از آنجایی که در مالتیپل میلوما فعالیت استئوبلاستیک کاملاً متوقف شده است، اسکن استخوان ممکن است <strong class="em">کاملاً نرمال</strong> نشان داده شود! بنابراین برای میلوما گرافی ساده استخوانی ارزش تشخیصی دارد و نیازی به اسکن استخوان نیست.
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 6 -->
+  <div id="sec6" class="section-header sh-teal">
+    <div class="icon">⚖️</div>
+    <div>۶. افتراق مالتیپل میلوما از MGUS</div>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>گاموپاتی مونوکلونال با اهمیت نامشخص (MGUS)</h4>
+    <p>
+      بیماری <strong class="em">MGUS</strong> مخفف <em>Monoclonal Gammopathy of Undetermined Significance</em> است. در واقع یک گاموپاتی است که از نظر بالینی در ابتدا اهمیت خطیری ندارد و نیاز به درمان ندارد.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>ویژگی / پارامتر</th>
+            <th>مالتیپل میلوما (Multiple Myeloma)</th>
+            <th>بیماری MGUS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>سطح M-component</strong></td>
+            <td><span class="tag tag-red">بالای ۳ g/dL</span></td>
+            <td><span class="tag tag-green">کمتر از ۳ g/dL</span></td>
+          </tr>
+          <tr>
+            <td><strong>پلاسماسل مغز استخوان</strong></td>
+            <td><span class="tag tag-red">بالای ۱۰٪ (یا بالای ۳۰٪)</span></td>
+            <td><span class="tag tag-green">کمتر از ۱۰٪</span></td>
+          </tr>
+          <tr>
+            <td><strong>معیارهای CRAB</strong></td>
+            <td><span class="tag tag-red">وجود دارد (ضایعه کلیوی/استخوانی/آنمی)</span></td>
+            <td><span class="tag tag-green">وجود ندارد (کاملاً بدون علامت)</span></td>
+          </tr>
+          <tr>
+            <td><strong>نیاز به درمان دارویی</strong></td>
+            <td><span class="tag tag-red">درمان فوری و حیاتی</span></td>
+            <td><span class="tag tag-green">بدون نیاز به درمان (فقط تحت نظر)</span></td>
+          </tr>
+          <tr>
+            <td><strong>سیر و سیر تحول</strong></td>
+            <td>پیشرونده و بدخیم</td>
+            <td>۱۰٪ بیماران پس از سال‌ها به سمت میلوما می‌روند.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- SECTION 7 -->
+  <div id="sec7" class="section-header sh-indigo">
+    <div class="icon">📈</div>
+    <div>۷. پیش‌آگهی، طول عمر و مرحله‌بندی (Staging)</div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>مرحله‌بندی بیماری میلوما</h4>
+    <p>بیماری میلوما بر اساس میزان آنمی، سطح کلسیم خون، میزان M-component و عملکرد کلیه به سه مرحله (Stage 1 تا Stage 3) تقسیم‌بندی می‌شود:</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-green">
+        <h5>استیج ۱ (Best Prognosis)</h5>
+        <p>طول عمر متوسط حدود ۶۲ ماه (حدود ۵ سال). طبق اظهار استاد، متوسط طول عمر در گذشته ۲ تا ۳ سال بوده است.</p>
+      </div>
+      <div class="mini-card mc-red">
+        <h5>استیج ۳ (Worst Prognosis)</h5>
+        <p>طول عمر متوسط حدود ۲۹ ماه (طبق اظهار استاد در گذشته زیر ۶ ماه بوده است).</p>
+      </div>
+    </div>
+
+    <div class="infobox ib-blue">
+      <span class="ib-icon">🚀</span>
+      <div>
+        <strong>تحول شگرف در بقای بیماران:</strong> در گذشته مالتیپل میلوما به علت درد استخوان وحشتناک و طول عمر بسیار کوتاه، بیماری بسیار سختی بود. اما امروزه در رفرنس هاریسون بقای بیماران میلوما <strong class="em2">بالای ۱۰ سال</strong> ذکر شده است و درمان‌های جدید سیر بالینی بیماری را کاملاً متحول کرده‌اند (اگرچه هنوز اصطلاح Cure یا درمان قطعی کاملاً دائم برای آن به کار نمی‌رود).
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 8 -->
+  <div id="sec8" class="section-header sh-pink">
+    <div class="icon">💊</div>
+    <div>۸. پروتکل‌های درمانی و داروشناسی مالتیپل میلوما</div>
+  </div>
+
+  <div class="subsection sub-pink">
+    <h4>۱. شیمی‌درمانی سنتی (Conventional Chemotherapy)</h4>
+    <p>در گذشته از قرص‌های شیمی‌درمانی مانند <span class="tag tag-purple">Melphalan (ملفالان)</span> و <span class="tag tag-purple">Cyclophosphamide (سیکلوفسفامید)</span> استفاده می‌شد. علائم سریعاً فروکش می‌کرد اما پس از ۴ تا ۵ ماه بیماری عود کرده و نسبت به درمان مقاوم می‌شد.</p>
+
+    <h4 style="margin-top:20px;">۲. استروئید درمانی (Steroid Therapy)</h4>
+    <p>کورتیکواستروئیدها (<span class="tag tag-pink">Dexamethasone</span> و <span class="tag tag-pink">Prednisolone</span>) پایه اصلی و یکی از ارکان مهم درمان میلوما هستند. مکانیسم‌های اثر استروئیدها عبارتند از:</p>
+    <ul class="list-styled purple">
+      <li>
+        <span class="li-content">
+          از بین بردن و آپوپتوز لنفوسیت‌ها و پلاسماسل‌ها (به همین دلیل در تمامی لنفوم‌ها کاربرد دارند).
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong class="em">مهار Osteoclast Activating Factor (OAF):</strong> استروئیدها عامل لیزکننده و تخریب‌کننده استخوان را مهار کرده و مانع پوکی و کاهش درد استخوان می‌شوند.
+        </span>
+      </li>
+    </ul>
+
+    <h4 style="margin-top:20px;">۳. درمان‌های نوین و داروی هدفمند (Novel Therapeutics)</h4>
+    <p>با کشف نقش سایپوکین‌ها به‌خصوص <strong class="em">اینترلوکین-۶ (IL-6)</strong> در پرولیفراسیون میلوما و تخریب استخوانی، داروسازی متحول شد:</p>
+
+    <div class="kv-row">
+      <div class="kv-key">تالی دومید (Thalidomide):</div>
+      <div class="kv-value">داروی قدیمی ضد تهوع در بارداری که به دلیل عارضه نقص عضو نوزادان (آژنزی دست و پا) از بازار جمع شده بود. امروزه به دلیل <strong class="em">مهار اینترلوکین ۶ (IL-6)</strong> و مهار آنژیوژنز (جلویگیری از تشکیل عروق اطراف تومور) انقلابی در درمان میلوما ایجاد کرده است. عارضه مهم آن <span class="tag tag-red">نوروپاتی محیطی</span> است.</div>
+    </div>
+
+    <div class="kv-row">
+      <div class="kv-key">لَنالیدومید (Lenalidomide):</div>
+      <div class="kv-value">از مشتقات جدیدتر و کم‌عارضه‌تر تالیدومید که به صورت روتین در درمان میلوما استفاده می‌شود.</div>
+    </div>
+
+    <div class="kv-row">
+      <div class="kv-key">بورتزومیب (Bortezomib):</div>
+      <div class="kv-value">داروی مهارکننده پروتئازوم (<span class="tag tag-blue">Proteasome Inhibitor</span>) که به صورت اختصاصی بر روی پلاسماسل اثر گذاشته و پروگنوز بیماری را بسیار عالی کرده است.</div>
+    </div>
+
+    <div class="infobox ib-green">
+      <span class="ib-icon">💊</span>
+      <div>
+        <strong>پروتکل استاندارد امروزی:</strong> امروزه پروتکل استاندارد درمانی، ترکیب ترکیبی از <strong class="em3">Bortezomib + Lenalidomide + Dexamethasone</strong> است.
+      </div>
+    </div>
+
+    <h4 style="margin-top:20px;">۴. پیوند سلول‌های بنیادی (Stem Cell Transplantation)</h4>
+    <p>برای افزایش طول عمر و بقای بالای ۱۰ سال و جلوگیری از عود انجام می‌شود:</p>
+
+    <ul class="list-styled green">
+      <li>
+        <span class="li-content">
+          <strong>پیوند اتولوگ (Autologous):</strong> انتخاب اصلی در بیماران با سن بالا پس از فروکش اولیه بیماری (Remission) است که از سلول‌های خود بیمار استفاده شده و عوارض کمی دارد.
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>پیوند آلوژنیک (Allogeneic):</strong> در بیماران با ریسک بالا (High Risk) استفاده می‌شود.
+        </span>
+      </li>
+    </ul>
+
+    <h4 style="margin-top:20px;">۵. درمان‌های حمایتی و علامتی (Symptomatic Treatments)</h4>
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>پلاسمادرمانی و پلاسمالیز (Plasmapheresis)</h5>
+        <p>برای کاهش سریع ویسکوزیته خون در سندرم هایپرویسکوزیته شدید جهت پیشگیری از سکته و اختلال بینایی.</p>
+      </div>
+      <div class="mini-card mc-orange">
+        <h5>رادیوتراپی و جراحی</h5>
+        <p>استفاده از رادیوتراپی موضعی برای ضایعات استخوانی دردناک و جراحی اورژانسی هنگام فشار مهره بر نخاع.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 9 -->
+  <div id="sec9" class="section-header sh-brown">
+    <div class="icon">🩸</div>
+    <div>۹. ماکروگلوبولینمی والدنشتروم (Waldenström Macroglobulinemia)</div>
+  </div>
+
+  <div class="subsection sub-brown">
+    <h4>تعریف و خصوصیات بیماری والدنشتروم</h4>
+    <p>
+      پس از مالتیپل میلوما، بیماری <strong class="em">ماکروگلوبولینمی والدنشتروم (WM)</strong> یکی از اختلالات نسبتاً شایع پلاسماسل/لنفوپلاسماسیتی است. تظاهر اصلی بیماری <strong class="em">آنمی نورموکروم نورموسیتیک</strong> است.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>پارامتر / علامت</th>
+            <th>بیماری مالتیپل میلوما (MM)</th>
+            <th>ماکروگلوبولینمی والدنشتروم (WM)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ایمونوگلوبولین اصلی ترشحی</strong></td>
+            <td>عمدتاً IgG یا IgA</td>
+            <td><strong class="em">فقط IgM (M-component بالا)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>ضایعات تخریبی استخوان</strong></td>
+            <td><span class="tag tag-red">شایع (Punched-out / Lytic)</span></td>
+            <td><span class="tag tag-green">وجود ندارد (بدون اختلال استخوانی)</span></td>
+          </tr>
+          <tr>
+            <td><strong>هایپرکلسیمی و نارسایی کلیه</strong></td>
+            <td><span class="tag tag-red">بسیار شایع (معیار CRAB)</span></td>
+            <td><span class="tag tag-green">وجود ندارد</span></td>
+          </tr>
+          <tr>
+            <td><strong>بزرگی کبد، طحال و لنف‌نودها</strong></td>
+            <td><span class="tag tag-green">نادر است</span></td>
+            <td><span class="tag tag-red">شایع (هپاتواسپلنومگالی و لنفادنوپاتی)</span></td>
+          </tr>
+          <tr>
+            <td><strong>سندرم هایپرویسکوزیته و نوروپاتی</strong></td>
+            <td>در subtype های خاص</td>
+            <td><span class="tag tag-red">بسیار شایع (به علت تخریب میلین با IgM)</span></td>
+          </tr>
+          <tr>
+            <td><strong>سلول‌های مغز استخوان</strong></td>
+            <td>پلاسماسل‌های بدخیم (>۱۰٪)</td>
+            <td>سلول‌های لنفوپلاسماسیتی (Lymphoplasmacytic)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin-top:20px;">درمان ماکروگلوبولینمی والدنشتروم</h4>
+    <p>اگرچه پروگنوز بیمار ممکن است بدتر از میلوما باشد، اما با داروهای جدید قابل کنترل است:</p>
+    <ul class="list-styled teal">
+      <li>
+        <span class="li-content">
+          <strong>خط اول درمانی:</strong> استفاده از داروی <span class="tag tag-teal">Rituximab (ریتوکسی‌ماب - آنتی CD20)</span> به تنهایی یا در ترکیب با داروهای آلمیلاتور (مانند بنداموستین و سیکلوفسفامید).
+        </span>
+      </li>
+      <li>
+        <span class="li-content">
+          <strong>داروهای مهارکننده پروتئازوم:</strong> استفاده از <span class="tag tag-blue">Bortezomib (بورتزومیب)</span> پاسخ درمانی بسیار خوبی ایجاد می‌کند.
+        </span>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="footer">
+    کورس بیماری‌های خون | جلسه : اختلالات پلاسماسل و مالتیپل میلوما<br/>
+تهیه کننده احمدرضا عبداللهی پور  </div>
+
+</div> <!-- END MAIN -->
+
+<!-- ===== نوار شناور ابزار چند پلتفرمی ===== -->
+<div id="highlight-panel">
+  <span>🖍️ ابزار مطالعه:</span>
+  <button class="hl-btn hl-btn-yellow" onclick="applyColorHighlight('#fff59d')" title="زرد"></button>
+  <button class="hl-btn hl-btn-green" onclick="applyColorHighlight('#c8e6c9')" title="سبز"></button>
+  <button class="hl-btn hl-btn-blue" onclick="applyColorHighlight('#bbdefb')" title="آبی"></button>
+  <button class="hl-btn hl-btn-pink" onclick="applyColorHighlight('#f8bbd0')" title="صورتی"></button>
+  <button class="panel-action-btn" onclick="addNoteAtSelection()">📝 یادداشت</button>
+  <button class="panel-action-btn" onclick="viewAllNotes()">🔍 لیست یادداشت‌ها</button>
+  <button class="panel-action-btn panel-action-btn-red" onclick="clearSelectedHighlight()">❌ پاک‌کردن</button>
+  <button class="panel-action-btn" style="background:#2e7d32;" onclick="exportModifiedHTML()">📥 خروجی گرفتن از فایل</button>
+</div>
+
+<!-- پنجره مودال ثبت/ویرایش یادداشت -->
+<div class="modal-overlay" id="note-edit-modal">
+  <div class="modal-card">
+    <h4 id="modal-title">ثبت یادداشت جدید در این محل</h4>
+    <textarea class="modal-textarea" id="modal-note-input" placeholder="نکته مهم کلاسی خود را جهت مرور سریع بنویسید..."></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="saveNoteChanges()">💾 ذخیره تغییرات</button>
+      <button class="btn btn-danger" id="btn-delete-note" onclick="deleteActiveNote()">❌ حذف یادداشت</button>
+      <button class="btn btn-secondary" onclick="closeNoteModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مودال لیست همه‌ی یادداشت‌ها -->
+<div class="modal-overlay" id="all-notes-modal">
+  <div class="modal-card" style="max-height: 80%; overflow-y: auto; max-width: 600px;">
+    <h4>📋 تمام یادداشت‌های ثبت‌شده شما</h4>
+    <div id="all-notes-list" style="margin-bottom: 20px;">
+      <!-- لیست پویا به صورت خودکار پر خواهد شد -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeAllNotesModal()">بستن پنجره</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SCRIPT ===== -->
+<script>
+  const storageStateKey = "gi_pharma_session17_interactive_state";
+  let savedRange = null; 
+  let activeMarker = null;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPageState();
+  });
+
+  function savePageState() {
+    const mainHTML = document.querySelector('.main').innerHTML;
+    localStorage.setItem(storageStateKey, mainHTML);
+  }
+
+  function loadPageState() {
+    const savedHTML = localStorage.getItem(storageStateKey);
+    if (savedHTML) {
+      document.querySelector('.main').innerHTML = savedHTML;
+    }
+  }
+
+  function applyColorHighlight(colorHex) {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا متنی از جزوه را با ماوس یا لمس طولانی انتخاب کنید.");
+      return;
+    }
+
+    const main = document.querySelector('.main');
+    const originalEditable = main.contentEditable;
+    
+    main.contentEditable = "true";
+    
+    try {
+      document.execCommand("styleWithCSS", false, true);
+      document.execCommand("backColor", false, colorHex);
+    } catch (e) {
+      console.error("خطای هایلایت:", e);
+    }
+    
+    main.contentEditable = originalEditable;
+    selection.removeAllRanges();
+    savePageState();
+  }
+
+  function clearSelectedHighlight() {
+    applyColorHighlight('transparent');
+  }
+
+  function addNoteAtSelection() {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا بخشی از متن را با کشیدن انگشت یا ماوس انتخاب کنید تا یادداشت به آنجا متصل شود.");
+      return;
+    }
+
+    savedRange = selection.getRangeAt(0).cloneRange();
+    
+    activeMarker = null; 
+    document.getElementById("modal-title").innerText = "ثبت یادداشت جدید در این محل";
+    document.getElementById("modal-note-input").value = "";
+    document.getElementById("btn-delete-note").style.display = "none";
+    document.getElementById("note-edit-modal").style.display = "flex";
+  }
+
+  function saveNoteChanges() {
+    const text = document.getElementById("modal-note-input").value.trim();
+    if (!text) {
+      alert("لطفاً متن یادداشت را وارد کنید.");
+      return;
+    }
+
+    if (activeMarker === null) {
+      if (savedRange) {
+        const marker = document.createElement("span");
+        marker.className = "note-marker";
+        marker.setAttribute("data-note", text);
+        marker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+        marker.contentEditable = "false";
+        
+        try {
+          savedRange.collapse(false);
+          savedRange.insertNode(marker);
+        } catch (e) {
+          console.error("Error inserting marker:", e);
+          alert("امکان درج یادداشت در این بخش به دلیل تداخل تگ‌ها وجود ندارد. لطفا متن ساده‌تری را انتخاب کنید.");
+        }
+        savedRange = null;
+      } else {
+        alert("محدوده متن انتخاب شده معتبر نیست. لطفاً مجدداً متن را انتخاب کنید.");
+        return;
+      }
+    } else {
+      activeMarker.setAttribute("data-note", text);
+      activeMarker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+    }
+
+    closeNoteModal();
+    savePageState();
+  }
+
+  function deleteActiveNote() {
+    if (activeMarker && confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      activeMarker.remove();
+      closeNoteModal();
+      savePageState();
+    }
+  }
+
+  function closeNoteModal() {
+    document.getElementById("note-edit-modal").style.display = "none";
+    activeMarker = null;
+    savedRange = null;
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("note-marker")) {
+      activeMarker = e.target;
+      const savedText = activeMarker.getAttribute("data-note") || "";
+      document.getElementById("modal-title").innerText = "مشاهده و ویرایش یادداشت";
+      document.getElementById("modal-note-input").value = savedText;
+      document.getElementById("btn-delete-note").style.display = "inline-block";
+      document.getElementById("note-edit-modal").style.display = "flex";
+    }
+  });
+
+  function viewAllNotes() {
+    const markers = document.querySelectorAll(".note-marker");
+    const listContainer = document.getElementById("all-notes-list");
+    listContainer.innerHTML = "";
+
+    if (markers.length === 0) {
+      listContainer.innerHTML = '<p style="text-align:center; color:var(--muted); font-size:14px; padding:20px 0;">هیچ یادداشتی در کل متن ثبت نشده است.</p>';
+      document.getElementById("all-notes-modal").style.display = "flex";
+      return;
+    }
+
+    markers.forEach((marker, index) => {
+      const noteText = marker.getAttribute("data-note") || "";
+      const context = marker.previousSibling ? marker.previousSibling.textContent.slice(-35) : "...";
+      
+      const card = document.createElement("div");
+      card.className = "mini-card mc-blue";
+      card.style.marginBottom = "12px";
+      card.innerHTML = `
+        <div style="font-size:11px; color:var(--muted); margin-bottom:5px;">یادداشت شماره ${index + 1} (متن مجاور: "...${escapeHTML(context)}")</div>
+        <div style="font-weight:bold; font-size:14px; line-height:1.6; white-space:pre-wrap; color:var(--text);">${escapeHTML(noteText)}</div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button onclick="scrollToMarker(${index})" class="tag tag-blue" style="border:none; cursor:pointer; padding:4px 10px;">🔍 پرش به محل یادداشت</button>
+          <button onclick="deleteMarkerFromList(${index})" class="tag tag-red" style="border:none; cursor:pointer; padding:4px 10px;">❌ حذف</button>
+        </div>
+      `;
+      listContainer.appendChild(card);
+    });
+
+    document.getElementById("all-notes-modal").style.display = "flex";
+  }
+
+  window.scrollToMarker = function(index) {
+    const markers = document.querySelectorAll(".note-marker");
+    if (markers[index]) {
+      closeAllNotesModal();
+      markers[index].scrollIntoView({ behavior: "smooth", block: "center" });
+      
+      const originalBg = markers[index].style.backgroundColor;
+      markers[index].style.backgroundColor = "#ff5252";
+      markers[index].style.transform = "scale(1.4)";
+      
+      setTimeout(() => {
+        markers[index].style.backgroundColor = originalBg;
+        markers[index].style.transform = "scale(1)";
+      }, 1500);
+    }
+  };
+
+  window.deleteMarkerFromList = function(index) {
+    if (confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      const markers = document.querySelectorAll(".note-marker");
+      if (markers[index]) {
+        markers[index].remove();
+        savePageState();
+        viewAllNotes(); 
+      }
+    }
+  };
+
+  function exportModifiedHTML() {
+    const docClone = document.cloneNode(true);
+    const currentMainHTML = document.querySelector('.main').innerHTML;
+    docClone.querySelector('.main').innerHTML = currentMainHTML;
+    
+    const htmlString = '<!DOCTYPE html>\n' + docClone.documentElement.outerHTML;
+    
+    const blob = new Blob([htmlString], { type: "text/html;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "hematology_session17_interactive_output.html";
+    link.click();
+  }
+
+  function closeAllNotesModal() {
+    document.getElementById("all-notes-modal").style.display = "none";
+  }
+
+  function escapeHTML(str) {
+    return str.replace(/[&<>'"]/g, 
+      tag => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        "'": '&#39;',
+        '"': '&quot;'
+      }[tag] || tag)
+    );
+  }
+</script>
+</body>
+</html>
